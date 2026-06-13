@@ -4,7 +4,7 @@ A polished, animated **4-digit OTP (One-Time Password) verification** screen bui
 
 It shows a slick verification flow: digits drop into the boxes, a green glow sweeps across them, the boxes merge into a circle, and an animated checkmark draws itself on success.
 
-## ✨ Features
+## ✨ Features.
 
 - **Auto mode** — the screen self-types a demo code and loops forever (great for screen recordings / reels).
 - **Manual mode** — type your own 4 digits; it auto-verifies once all boxes are filled.
